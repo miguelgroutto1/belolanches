@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Belo Lanches — O Melhor Lanche de Bauru. Desde 2017. Delivery rápido, sabor inigualável. Peça pelo WhatsApp!">
+  <title>Belo Lanches | O Melhor Lanche de Bauru</title>
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="navbar__logo">
+        <img src="assets/logo.png" alt="Belo Lanches" width="130" height="56">
+      </a>
+      <button class="navbar__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="navbar__nav" id="navMenu">
+        <a href="#inicio" class="nav-link">Início</a>
+        <a href="#cardapio" class="nav-link">Cardápio</a>
+        <a href="#promocoes" class="nav-link">Promoções</a>
+        <a href="#localizacao" class="nav-link">Localização</a>
+        <a href="https://wa.me/5514997993931" target="_blank" rel="noopener" class="btn btn--whatsapp btn--sm nav-cta">Pedir Agora</a>
+        <button class="navbar__cart-btn" id="openCartNav" aria-label="Abrir carrinho">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" stroke="none" style="display:block;">
+            <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.75-3l1.1-2h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63z"/>
+          </svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero__bg">
+        <div class="hero__orb hero__orb--1"></div>
+        <div class="hero__orb hero__orb--2"></div>
+        <div class="hero__orb hero__orb--3"></div>
+      </div>
+      <div class="container hero__content">
+        <div class="hero__layout">
+          <div class="hero__logo-wrap animate-in">
+            <img src="assets/logo.png" alt="Belo Lanches — O Melhor Lanche de Bauru" class="hero__logo">
+          </div>
+          <div class="hero__text">
+            <span class="hero__badge animate-in">Desde 2017 em Bauru</span>
+            <h1 class="hero__title animate-in">O Melhor Lanche de Bauru</h1>
+            <p class="hero__subtitle animate-in">Tradição, sabor e delivery rápido de verdade. Monte seu pedido, personalize do seu jeito e receba quentinho na sua porta.</p>
+            <div class="hero__stats animate-in">
+              <div class="hero__stat"><strong>70+</strong><span>Itens no cardápio</span></div>
+              <div class="hero__stat"><strong>2017</strong><span>Ano de fundação</span></div>
+              <div class="hero__stat"><strong>100%</strong><span>Pedido via WhatsApp</span></div>
+            </div>
+            <div class="hero__cta animate-in">
+              <a href="#cardapio" class="btn btn--primary btn--lg">Ver Cardápio</a>
+              <a href="https://wa.me/5514997993931" target="_blank" rel="noopener" class="btn btn--outline-light btn--lg">Pedir pelo WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="diferenciais">
+      <div class="container">
+        <div class="diferenciais__grid">
+          <article class="card card--feature animate-on-scroll">
+            <div class="card__icon-wrap">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+            </div>
+            <h3>Desde 2017</h3>
+            <p>Tradição e qualidade que Bauru conhece e confia há anos.</p>
+          </article>
+          <article class="card card--feature animate-on-scroll">
+            <div class="card__icon-wrap">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>Delivery Rápido</h3>
+            <p>Seu lanche preparado na hora e entregue sem demora.</p>
+          </article>
+          <article class="card card--feature animate-on-scroll">
+            <div class="card__icon-wrap">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </div>
+            <h3>Sabor Inigualável</h3>
+            <p>Ingredientes frescos e receitas exclusivas da casa.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="promocoes" id="promocoes">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <span class="section-tag">Ofertas</span>
+          <h2 class="section-title">Promoções do Dia</h2>
+          <p class="section-subtitle">Preços especiais de segunda a quarta-feira</p>
+        </div>
+        <div class="promocoes__grid" id="promocoesGrid"></div>
+      </div>
+    </section>
+
+    <section class="cardapio" id="cardapio">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <span class="section-tag">Peça agora</span>
+          <h2 class="section-title">Cardápio Completo</h2>
+          <p class="section-subtitle">Escolha, personalize com adicionais e finalize pelo WhatsApp</p>
+        </div>
+
+        <div class="tabs animate-on-scroll" id="categoryTabs" role="tablist"></div>
+
+        <div class="cardapio__layout">
+          <div class="cardapio__products">
+            <div class="products-grid" id="productsGrid"></div>
+          </div>
+
+          <aside class="cart cart--desktop" id="cartDesktop" aria-label="Carrinho de compras">
+            <div class="cart__header">
+              <div>
+                <h3>Seu Pedido</h3>
+                <span class="cart__count" id="cartCountDesktop">0 itens</span>
+              </div>
+              <img src="assets/logo.png" alt="" class="cart__header-logo" aria-hidden="true">
+            </div>
+            <div class="cart__items" id="cartItemsDesktop"></div>
+            <div class="cart__empty" id="cartEmptyDesktop">
+              <img src="assets/logo.png" alt="" class="cart__empty-logo" aria-hidden="true">
+              <p>Carrinho vazio</p>
+              <span>Explore o cardápio e monte seu pedido</span>
+            </div>
+            <div class="cart__footer" id="cartFooterDesktop">
+              <div class="cart__total">
+                <span>Total do pedido</span>
+                <strong id="cartTotalDesktop">R$ 0,00</strong>
+              </div>
+              <label class="cart__field">
+                <span class="cart__field-label">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                  Endereço de entrega
+                </span>
+                <input type="text" id="addressDesktop" placeholder="Rua, número, bairro, complemento...">
+              </label>
+              <label class="cart__field">
+                <span class="cart__field-label">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+                  Observações gerais
+                </span>
+                <textarea id="notesDesktop" rows="2" placeholder="Ex: tocar a campainha, troco para R$50..."></textarea>
+              </label>
+              <button class="btn btn--whatsapp btn--full btn--lg" id="sendOrderDesktop">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Enviar pedido pelo WhatsApp
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="localizacao" id="localizacao">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <span class="section-tag">Visite-nos</span>
+          <h2 class="section-title">Onde Estamos</h2>
+        </div>
+        <div class="localizacao__content animate-on-scroll">
+          <div class="localizacao__info">
+            <img src="assets/logo.png" alt="Belo Lanches" class="localizacao__logo">
+            <p class="localizacao__address">
+              R. Florentino Alexandrino de Oliveira, 1-05<br>
+              Jardim Ouro Verde, Bauru - SP<br>
+              CEP 17056-493
+            </p>
+            <div class="localizacao__actions">
+              <a href="https://maps.google.com/?q=R.+Florentino+Alexandrino+de+Oliveira,+1-05+-+Jardim+Ouro+Verde,+Bauru+-+SP,+17056-493" target="_blank" rel="noopener" class="btn btn--primary">Ver no Google Maps</a>
+              <a href="https://wa.me/5514997993931" target="_blank" rel="noopener" class="btn btn--whatsapp">WhatsApp</a>
+            </div>
+          </div>
+          <div class="localizacao__map">
+            <iframe
+              title="Localização Belo Lanches"
+              src="https://maps.google.com/maps?q=R.+Florentino+Alexandrino+de+Oliveira,+1-05+-+Jardim+Ouro+Verde,+Bauru+-+SP,+17056-493&hl=pt&z=16&output=embed"
+              width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="assets/logo.png" alt="Belo Lanches" class="footer__logo">
+        <p>O Melhor Lanche de Bauru</p>
+        <span class="footer__since">Desde 2017</span>
+      </div>
+      <div class="footer__contact">
+        <h4>Contato</h4>
+        <a href="https://wa.me/5514997993931" target="_blank" rel="noopener">+55 (14) 99799-3931</a>
+        <a href="https://instagram.com/belolanchesbauru" target="_blank" rel="noopener">@belolanchesbauru</a>
+        <p>R. Florentino Alexandrino de Oliveira, 1-05<br>Jardim Ouro Verde, Bauru - SP</p>
+      </div>
+      <div class="footer__payment">
+        <h4>Pagamento</h4>
+        <div class="payment-icons">
+          <span>Mastercard</span><span>Visa</span><span>Elo</span>
+          <span>Hipercard</span><span>Pix</span><span>PicPay</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer__copy">
+      <p>© 2026 Belo Lanches — Todos os direitos reservados - Feito por <a href="https://miguelgroutto1.github.io/pm/">Miguel Groutto</a></p>
+    </div>
+  </footer>
+
+  <div class="cart-bar" id="cartBar">
+    <button class="cart-bar__btn" id="openCartMobile" aria-label="Abrir carrinho">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" stroke="none" style="display:block;">
+        <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2zm-9.75-3l1.1-2h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63z"/>
+      </svg>
+      <span class="cart-badge" id="cartBadgeMobile">0</span>
+      <span class="cart-bar__text">Ver pedido</span>
+      <strong id="cartBarTotal">R$ 0,00</strong>
+    </button>
+  </div>
+
+  <div class="cart-modal" id="cartModal" aria-hidden="true">
+    <div class="cart-modal__overlay" id="cartModalOverlay"></div>
+    <div class="cart-modal__panel">
+      <div class="cart-modal__header">
+        <div>
+          <h3>Seu Pedido</h3>
+          <span class="cart__count" id="cartCountMobile">0 itens</span>
+        </div>
+        <button class="cart-modal__close" id="closeCartModal" aria-label="Fechar carrinho">&times;</button>
+      </div>
+      <div class="cart__items" id="cartItemsMobile"></div>
+      <div class="cart__empty" id="cartEmptyMobile">
+        <img src="assets/logo.png" alt="" class="cart__empty-logo" aria-hidden="true">
+        <p>Carrinho vazio</p>
+        <span>Explore o cardápio e monte seu pedido</span>
+      </div>
+      <div class="cart__footer" id="cartFooterMobile">
+        <div class="cart__total">
+          <span>Total do pedido</span>
+          <strong id="cartTotalMobile">R$ 0,00</strong>
+        </div>
+        <label class="cart__field">
+          <span class="cart__field-label">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            Endereço de entrega
+          </span>
+          <input type="text" id="addressMobile" placeholder="Rua, número, bairro, complemento...">
+        </label>
+        <label class="cart__field">
+          <span class="cart__field-label">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/></svg>
+            Observações gerais
+          </span>
+          <textarea id="notesMobile" rows="2" placeholder="Ex: tocar a campainha, troco para R$50..."></textarea>
+        </label>
+        <button class="btn btn--whatsapp btn--full btn--lg" id="sendOrderMobile">Enviar pedido pelo WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="addon-modal" id="addonModal" aria-hidden="true">
+    <div class="addon-modal__overlay" id="addonModalOverlay"></div>
+    <div class="addon-modal__panel">
+      <div class="addon-modal__header">
+        <img src="assets/logo.png" alt="" class="addon-modal__logo" aria-hidden="true">
+        <div class="addon-modal__title-wrap">
+          <span class="addon-modal__label-top">Personalizar</span>
+          <h3 id="addonModalTitle">Adicionar ao pedido</h3>
+        </div>
+        <button class="addon-modal__close" id="closeAddonModal" aria-label="Fechar">&times;</button>
+      </div>
+      <p class="addon-modal__desc" id="addonModalDesc"></p>
+      <p class="addon-modal__price" id="addonModalPrice"></p>
+      <div class="addon-modal__size" id="sizeSelector" hidden>
+        <p class="addon-modal__label">Escolha o tamanho</p>
+        <div class="size-options" id="sizeOptions"></div>
+      </div>
+      <div class="addon-modal__addons" id="addonsSection" hidden>
+        <p class="addon-modal__label">Adicionais (opcional)</p>
+        <div class="addons-list" id="addonsList"></div>
+      </div>
+      <label class="cart__field">
+        <span class="cart__field-label">Observações deste item</span>
+        <input type="text" id="itemNotes" placeholder="Ex: sem cebola, bem passado...">
+      </label>
+      <div class="addon-modal__footer">
+        <div class="addon-modal__subtotal">Subtotal: <strong id="addonSubtotal">R$ 0,00</strong></div>
+        <button class="btn btn--primary btn--full btn--lg" id="confirmAddItem">Adicionar ao carrinho</button>
+      </div>
+    </div>
+  </div>
+
+  <a href="https://wa.me/5514997993931" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Fale conosco pelo WhatsApp" data-tooltip="Fale conosco!">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
