@@ -345,7 +345,7 @@ function renderCartItemHTML(item) {
   const addonsTotal = item.addons.reduce((s, a) => s + a.price, 0);
   const subtotal = getItemSubtotal(item);
   const addonsText = item.addons.length
-    ? item.addons.map(a => a.name).join(', ') + (addonsTotal > 0 ? ` (${formatPrice(addonsTotal)})` : '')
+    ? 'Adicional: ' + item.addons.map(a => a.name).join(', ') + (addonsTotal > 0 ? ` (${formatPrice(addonsTotal)})` : '')
     : '';
 
   const qtyBadge = item.qty > 1 ? `<span class="cart-item__qty-badge">${item.qty}x</span>` : '';
